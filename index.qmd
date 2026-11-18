@@ -19,8 +19,6 @@ The ASI Summit at Rice University is a soccer analytics conference that brings t
 
 The 2027 Summit will begin on the afternoon of Friday, March 26, and run all day Saturday, March 27.
 
-**Our [Call for Proposals](call-for-proposals) is open until October 23.**
-
 **Our [Call for Abstracts](call-for-abstracts) is open until December 1.**
 
 The goals of the ASI Summit are:
