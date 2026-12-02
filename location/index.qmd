@@ -4,7 +4,11 @@ title: "Location"
 
 ## Venue
 
+<!--
 The ASI Summit will be held on the campus of Rice University.
+-->
+
+The ASI Summit will be held on the campus of Rice University, at the [BioScience Research Collective](https://maps.app.goo.gl/snHpJLWU3npe9NQw5){target=_blank} (BRC).
 
 ## Parking
 
@@ -12,7 +16,11 @@ We will have free parking available on site for Summit attendees.
 
 ## Hotels
 
+<!--
 We expect to arrange a courtesy block for Summit attendees. Stay tuned.
+-->
+
+We have a courtesy block at the nearby [DoubleTree in the Houston Medical Center](https://maps.app.goo.gl/5VWrK7cPydD1Be4t7){target=_blank}, an 10-minute walk from the BRC. Book your stay at our discounted group rate using this [link](https://group.doubletree.com/56yd33){target=_blank}. The group cutoff date is March 5.
 
 ## Child and Family Care
 
