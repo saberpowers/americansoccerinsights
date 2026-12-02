@@ -7,8 +7,8 @@ website:
   search: false
   navbar:
     right:
-      - call-for-abstracts/index.qmd
       - location/index.qmd
+      - program/index.qmd
       - registration/index.qmd
       - sponsors/index.qmd
       - about/index.qmd
