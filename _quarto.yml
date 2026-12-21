@@ -10,6 +10,7 @@ website:
       - location/index.qmd
       - program/index.qmd
       - registration/index.qmd
+      - scholarship/index.qmd
       - sponsors/index.qmd
       - about/index.qmd
       - text: Archive
